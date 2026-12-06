@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>CareerSphere AI</title>
+    <script>
+      // Single Page Apps for GitHub Pages
+      // Redirects 404 routes back to index.html with the query path
+      (function() {
+        var isGithubPages = window.location.hostname.endsWith('github.io');
+        var pathSegmentsToKeep = isGithubPages ? 1 : 0;
+        var l = window.location;
+        var newPath = l.pathname.split('/').slice(0, 1 + pathSegmentsToKeep).join('/') + '/?/' +
+          l.pathname.slice(1).split('/').slice(pathSegmentsToKeep).join('/').replace(/&/g, '~and~') +
+          (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
+          l.hash;
+        l.replace(l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') + newPath);
+      })();
+    </script>
+  </head>
+  <body>
+    <div style="font-family: system-ui, sans-serif; text-align: center; padding: 40px; color: #475569;">
+      <h2>CareerSphere AI</h2>
+      <p>Loading page...</p>
+    </div>
+  </body>
+</html>
